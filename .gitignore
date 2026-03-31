@@ -1,0 +1,9 @@
+# Ignore database credentials
+config/db.php
+
+# Ignore user uploaded images
+uploads/*
+!uploads/.gitkeep
+
+# Ignore macOS files
+.DS_Store
